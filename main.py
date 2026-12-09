@@ -1,7 +1,13 @@
 from pathlib import Path
 
+ENTRY = "Gently brown a tablespoon of butter until it smells nutty and turns golden, then stir it into hot instant-noodle broth for silky noodles and a toasted-hazelnut aroma."
 
-sentence = "Brown a tablespoon of butter until it smells like toasted hazelnuts, then stir it into instant noodles for a silky, golden broth that hugs every springy strand."
-output = Path("/output/entry.txt")
-output.parent.mkdir(parents=True, exist_ok=True)
-output.write_text(sentence, encoding="utf-8")
+
+def main() -> None:
+    output_path = Path("/output/entry.txt")
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    output_path.write_text(ENTRY, encoding="utf-8", newline="")
+
+
+if __name__ == "__main__":
+    main()
